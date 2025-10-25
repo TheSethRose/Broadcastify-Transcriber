@@ -1,0 +1,33 @@
+# Core ASR (Speech Recognition)
+torch
+torchaudio
+nemo_toolkit[all]
+
+# VAD (Voice Activity Detection) - included in torch via torch.hub
+# silero-vad is loaded dynamically, no direct dependency needed
+
+# Audio Capture & Processing
+yt-dlp
+pydub
+ffmpeg-python
+
+# Database
+psycopg2-binary
+sqlalchemy
+alembic
+
+# Data Validation
+pydantic
+
+# Configuration & Environment
+python-dotenv
+
+# Logging
+structlog
+
+# Development & Testing (optional)
+pytest
+pytest-cov
+black
+pylint
+mypy
